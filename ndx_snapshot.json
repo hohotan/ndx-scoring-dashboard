@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-27T09:58:31.645282",
+  "generated_at": "2026-11-29T19:37:54.266267",
   "latest": {
-    "date": "2026-11-25",
-    "ndx": 26046.9,
-    "pe": 24.61,
-    "pe_pct": 10.2,
-    "ma200": 28090.98,
-    "dev_pct": -7.28,
-    "vix": 28.29,
-    "pe_score": 26.9,
-    "ma_score": 14.6,
-    "vix_score": 26.6,
-    "total": 68.1,
-    "grade": "B"
+    "date": "2026-11-27",
+    "ndx": 26726.39,
+    "pe": 25.14,
+    "pe_pct": 13.1,
+    "ma200": 28098.61,
+    "dev_pct": -4.88,
+    "vix": 23.81,
+    "pe_score": 26.1,
+    "ma_score": 9.8,
+    "vix_score": 17.6,
+    "total": 53.5,
+    "grade": "C"
   },
   "source": "Wind: NDX.GI price, VIX.GI, EDB G0011659 PE proxy; latest PE/percentile = NDX.GI direct valuation"
 }
